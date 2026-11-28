@@ -1,7 +1,6 @@
 #include "functions.h"
 
 int main() {
-    // Write the menu here
-    // For instructions see the instructions file
+    // Ill write the menur once the modules are complete. Call your functions here for testing purposes.
     return 0;
 }

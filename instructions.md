@@ -1,7 +1,7 @@
 # Begin Work on a new feature
 
 ```
-git swtich develop
+git switch develop
 git pull origin develop
 git switch -c feature/my-feature
 ```
