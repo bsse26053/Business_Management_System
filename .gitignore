@@ -69,3 +69,4 @@ Testing/
 # Local test files
 test.cpp
 test_h.cpp
+run_test.sh
