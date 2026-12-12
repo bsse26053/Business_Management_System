@@ -83,8 +83,9 @@ int main() {
         cout << "1. Transaction Management" << endl;
         cout << "2. Inventory and Supply Management" << endl;
         cout << "3. Financial Analysis and Reporting" << endl;
+        cout << "4. Summary" << endl;
         if (role == 1) {
-          cout << "4. Manage Users" << endl;
+          cout << "5. Manage Users" << endl;
         }
         cout << "0. Logout" << endl;
         cout << "Enter choice: ";
@@ -100,6 +101,9 @@ int main() {
           financialMenu();
           break;
         case 4:
+          summaryMenu();
+          break;
+        case 5:
           if (role == 1) {
             userManagementMenu(userNames, userPasswords, userCount);
           } else {
